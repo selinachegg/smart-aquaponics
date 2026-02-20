@@ -1,0 +1,20 @@
+Mes salutations a vous alors je suis étudiante a L'institut national d'éléctronique et de génie electrique inelec a boumerdes venue avec mes 2 coworkers a fin 
+d'apporter un brain d'inteligence a l'aquaponie et cela se fera on conçevant un systeme de controle qui s'occupera des végéteaux ainsi que des poissons automatiquement 
+et qui necessite une très faible interventions de l'Homme, une seule personne suffira pou controller tout le systeme. 
+pour detailler  essayer d'abord d'imaginer de ce systeme la sera installé dans uns sorte de ferme aquaponique ( endroit fermé ) 
+ revenons au systeme, alors sera doté de plusieurs capteurs ( celui de température, humidité...) qui s'assurerent de créer un milieu adéquat pour la croissances 
+de nos plantes et poissons son fonctionement sera le suivant :
+il fera en sorte de stabiliser le micro climat de la ferme aquapnique selon les besoins climatique des plantes, dans le cas ou il y aura une baisse de température 
+ça entrainera automatiquement l'activation du systeme de rechauffement et dans le cas contraire celui de refroidissement sera activé 
+plus un capteur de niveau d 'eau est integré pour faire pomper l'eau du bassin des poissons jusqu'au plantes... 
+ de plus nous comptons introduire un nouvel element a l'aquaponie qui est " une sorte de bille d'argile" et qui aura comme but de servir
+d'intermédiaire entre les plantes et ses nutriments, ces billes la offre les conditions favorable pour la multiplication bacteriennes ce qui accelerera la decomposition
+de l'amonia au nitrate qui sera ensuite absorbé par les plantes
+et comme cerise sur le gateau notre systeme sera alimenté par l'ergie solaire... 
+nous avons réaliser un prototype qui marche a la perfection que nous aimerions bien vous mentrer. 
+sur ce, merci pour l ecoute
+
+I present myself with this project to bring a brain of intelligence to Aquaponics and this will be done in designing a control system that will take care of the plants 
+and fish automatically and which requires a very weak interventions of the Man, only one person will be enough to control the whole system.to detail first try to imagine
+this system will be installed in some kind of aquaponic farm (closed place)  back to the system, then will be endowed with several sensors (that of temperature, humidity...)
+which ensured to create a suitable medium for the growths of our plants and fish its
