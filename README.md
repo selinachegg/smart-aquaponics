@@ -17,7 +17,7 @@
 
 ## About the Project
 
-**Smart Aquaponics** is an embedded control system that automates the management of an aquaponic farm — an integrated environment where fish farming (*aquaculture*) and soilless plant growing (*hydroponics*) work together in a closed-loop ecosystem.
+**Smart Aquaponics** is an embedded control system that automates the management of an aquaponic farm, an integrated environment where fish farming (*aquaculture*) and soilless plant growing (*hydroponics*) work together in a closed-loop ecosystem.
 
 The system continuously monitors environmental conditions and activates the appropriate actuators **without human intervention**, reducing manual workload, optimizing energy use through solar power, and improving the overall yield of the farm.
 
@@ -25,8 +25,8 @@ This project was developed as a **final year thesis** at the *National Institute
 
 > **Authors:** CHEGGOUR Selina & CHEBAHI Manel  
 > **Supervisor:** Mr. Medjoudj  
-> **Institution:** INELEC — Boumerdes, Algeria  
-> **Period:** 2018–2019
+> **Institution:** INELEC, Boumerdes, Algeria  
+> **Period:** 2018 to 2019
 
 ---
 
@@ -53,7 +53,7 @@ The system reads four inputs and drives four outputs in a continuous control loo
 
 | Component | Description |
 |-----------|-------------|
-| NodeMCU-32S (ESP32) | Main microcontroller — Wi-Fi & Bluetooth, 39 I/O pins |
+| NodeMCU-32S (ESP32) | Main microcontroller, Wi-Fi & Bluetooth, 39 I/O pins |
 | DHT11 | Digital temperature & humidity sensor |
 | LDR (Phototransistor) | Ambient light sensor |
 | Grove water sensor | Water level detection |
@@ -69,7 +69,7 @@ The system reads four inputs and drives four outputs in a continuous control loo
 | Power supply module 3.3 V / 5 V | Voltage regulation |
 | 5 V USB boost regulator | Step-up for low-voltage sources |
 
-### Pin Configuration — ESP32 (NodeMCU-32S)
+### Pin Configuration: ESP32 (NodeMCU-32S)
 
 | Component | GPIO | Direction |
 |-----------|------|-----------|
@@ -82,7 +82,7 @@ The system reads four inputs and drives four outputs in a continuous control loo
 | Water pump IN1 | 16 | Output |
 | Water pump IN2 | 17 | Output |
 
-### Pin Configuration — Arduino UNO
+### Pin Configuration: Arduino UNO
 
 | Component | Pin | Direction |
 |-----------|-----|-----------|
@@ -107,11 +107,11 @@ smart-aquaponics/
 ├── calibration/
 │   ├── DHT11/                             ← Temperature & humidity sensor
 │   ├── water_level_sensor/                ← Water level sensor
-│   ├── sketch_oct02a/                     ← LDR light sensor
-│   ├── test_du_relay/                     ← Relay module
-│   ├── test_du_circuit_int_gr_l293ne/     ← H-Bridge motor driver
-│   ├── test_de_la_tension/                ← Solar panel & battery voltage
-│   └── sketch_oct28a/                     ← Bluetooth / serial communication
+│   ├── ldr_light_sensor/                  ← LDR light sensor
+│   ├── relay_test/                        ← Relay module
+│   ├── l293ne_driver_test/                ← H-Bridge motor driver
+│   ├── voltage_test/                      ← Solar panel & battery voltage
+│   └── bluetooth_serial_link/             ← Bluetooth / serial communication
 └── docs/
     ├── thesis-en.docx                     ← English final year thesis
     ├── thesis-fr.pdf                      ← French thesis
@@ -127,7 +127,7 @@ smart-aquaponics/
 
 ### Dependencies
 
-**ESP32 (primary — `src/esp32/`):**
+**ESP32 (primary: `src/esp32/`):**
 - [Adafruit Unified Sensor](https://github.com/adafruit/Adafruit_Sensor)
 - [Adafruit DHT Sensor Library](https://github.com/adafruit/DHT-sensor-library)
 
@@ -162,12 +162,12 @@ Each sketch in `calibration/` tests a single component in isolation. Open the sk
 | Sketch | Component tested | Key output |
 |--------|-----------------|------------|
 | `DHT11/` | DHT11 sensor | Temperature (°C) & humidity (%) |
-| `water_level_sensor/` | Grove water sensor | Raw ADC value (0–1023) |
-| `sketch_oct02a/` | LDR light sensor | Raw ADC value (0–1023) |
-| `test_du_relay/` | Relay module | Toggles every 10 s |
-| `test_du_circuit_int_gr_l293ne/` | L293D H-Bridge | Motor runs forward |
-| `test_de_la_tension/` | Solar panel / battery | Voltage mapped 0–5 V |
-| `sketch_oct28a/` | Bluetooth / serial link | LED toggled by serial char |
+| `water_level_sensor/` | Grove water sensor | Raw ADC value (0 to 1023) |
+| `ldr_light_sensor/` | LDR light sensor | Raw ADC value (0 to 1023) |
+| `relay_test/` | Relay module | Toggles every 10 s |
+| `l293ne_driver_test/` | L293D H-Bridge | Motor runs forward |
+| `voltage_test/` | Solar panel / battery | Voltage mapped 0 to 5 V |
+| `bluetooth_serial_link/` | Bluetooth / serial link | LED toggled by serial char |
 
 ---
 
